@@ -1,0 +1,9 @@
+{
+  "core": "4.3.1",
+  "plugins": {
+    "firebase-messaging": "2.1.0",
+    "barcode": "2.0.0",
+    "admob": "2.0.0"
+  },
+  "engineVersion": "1.3.11"
+}

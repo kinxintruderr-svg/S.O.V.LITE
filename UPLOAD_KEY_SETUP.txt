@@ -1,0 +1,16 @@
+SOV Lite upload signing setup
+
+The Android application ID is com.scorpiooctaviousvibelite.
+The upload build type is configured to use local signing properties.
+
+After Google confirms that the new upload key is active:
+1. Place sov-upload-key.jks in this android/ folder.
+2. Copy keystore.properties.example to keystore.properties.
+3. Fill in the passwords locally. Do not send them to anyone or commit this file.
+4. Build the upload variant using the project build workflow.
+
+The .pem file is a public certificate for Play Console reset only. It cannot sign an AAB.
+The .jks file is private and must be kept backed up.
+
+This package-name and signing-configuration preparation has not been built or tested
+with the Android SDK. Resolve any existing source compilation errors before release.
